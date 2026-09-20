@@ -202,8 +202,11 @@ a.inline-link { color: var(--accent); font-weight: 600; }
 .quote-form label { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.85rem; font-weight: 600; color: rgba(247,247,251,0.85); }
 .quote-form input, .quote-form select {
   background: rgba(247,247,251,0.06); border: 1px solid rgba(247,247,251,0.22); border-radius: 8px;
-  padding: 0.8rem 0.9rem; color: var(--paper); font-family: var(--sans); font-size: 0.95rem;
+  padding: 0.8rem 0.9rem; color: var(--paper); font-family: var(--sans);
+  font-size: 16px; /* 16px+ stops iOS Safari from zooming the page on focus */
+  width: 100%; min-width: 0; max-width: 100%;
 }
+.quote-form label, .quote-form__row > * { min-width: 0; }
 .quote-form input::placeholder { color: rgba(247,247,251,0.4); }
 .quote-form select option { color: #14141c; }
 .quote-form input:focus, .quote-form select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
