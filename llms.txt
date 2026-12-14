@@ -6,6 +6,7 @@ Talnt AI is a sister company to [Talnt Staffing](https://talntstaffing.com), whi
 
 ## Offers
 
+- [AI Help](https://www.talntai.com/ai-help.html): AI consulting for small business owners who want help choosing and setting up AI. Starts with a $197 two-hour workflow audit.
 - [AI Front Desk](https://www.talntai.com/ai-front-desk.html): An AI agent that answers calls and texts 24/7, texts back missed calls, books appointments, and requests reviews. Starter $297/mo, Growth $497/mo, one-time $750 setup.
 - [Full AI Setup](https://www.talntai.com/ai-setup.html): A persistent AI assistant built on a business — a context pack, a custom GPT, and task-specific tools inside ChatGPT, Perplexity, or Claude. $2,000 one-time.
 - [Pricing](https://www.talntai.com/pricing.html): Side-by-side comparison of all three offers.
