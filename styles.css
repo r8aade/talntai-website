@@ -287,3 +287,8 @@ a.inline-link { color: var(--accent); font-weight: 600; }
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Optional SMS consent on lead forms (needed for business texting registration) */
+.quote-form .quote-form__consent { display: flex; flex-direction: row; font-weight: 400; gap: .6rem; align-items: flex-start; margin: .25rem 0 1rem; font-size: .8rem; line-height: 1.45; color: inherit; opacity: .85; text-align: left; cursor: pointer; }
+.quote-form .quote-form__consent input { width: 18px; height: 18px; min-width: 18px; margin: .1rem 0 0; padding: 0; accent-color: #4338ca; }
+.quote-form .quote-form__consent a { color: inherit; text-decoration: underline; }

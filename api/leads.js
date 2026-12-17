@@ -25,6 +25,7 @@ async function sendLeadNotification(body) {
         `Timezone: ${body.timezone || '(not specified)'}`,
         `Tools used: ${body.tools || '(none provided)'}`,
         `Notes: ${body.notes || '(none provided)'}`,
+        `OK to text: ${body.sms_consent === 'yes' ? 'yes' : 'no'}`,
         `Email: ${email || '(none provided)'}`,
       ].join('\n'),
     }),
@@ -68,6 +69,7 @@ module.exports = async function handler(req, res) {
     body.tools || null,
     body.timezone ? `Timezone: ${body.timezone}` : null,
     body.notes ? `Notes: ${body.notes}` : null,
+    body.sms_consent === 'yes' ? `SMS consent: yes (web form, ${new Date().toISOString().slice(0, 10)})` : null,
   ].filter(Boolean).join(' — ');
 
   const nameParts = (body.name || '').trim().split(/\s+/).filter(Boolean);
